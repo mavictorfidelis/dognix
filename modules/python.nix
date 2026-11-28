@@ -12,4 +12,5 @@ pkgs.python3.withPackages (ps: with ps; [
   requests
   ipython
   pytest
+  supabase
 ])

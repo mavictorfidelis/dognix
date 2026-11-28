@@ -25,6 +25,11 @@
     openFirewall = true;
   };
 
+  services.postgresql = {
+    enable = true;
+    package = pkgs.postgresql_15;
+  };
+
 
   # PROGRAMS
 
@@ -48,6 +53,11 @@
       chmod = chmod;
       mount = mount;
     };
+  };
+
+  # npm
+  programs.npm = {
+    enable = true;
   };
 
   # OBS Studio

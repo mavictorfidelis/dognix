@@ -17,6 +17,7 @@
       "org.vinegarhq.Sober"
       "org.vinegarhq.Vinegar"
       "it.mijorus.gearlever"
+      "com.protonvpn.www"
     ];
   };
 }

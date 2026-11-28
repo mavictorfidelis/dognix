@@ -17,6 +17,7 @@
     openssl
     zlib
     libyaml
+    ncurses
   ];
 
   # Let gcc find headers and libraries from the system profile without extra flags

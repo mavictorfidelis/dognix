@@ -29,6 +29,7 @@ in
         // {
           "application/pdf" = "okularApplication_pdf.desktop";
           "inode/directory" = "org.kde.dolphin.desktop";
+          "video/*" = "vlc.desktop";
         };
     };
 

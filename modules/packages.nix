@@ -18,7 +18,7 @@ in
     #})
     vesktop
     fastfetch
-    # gearlever
+    #gearlever
     pciutils
     libreoffice
     easyeffects
@@ -41,14 +41,16 @@ in
     wl-clipboard
     kitty
     vlc
+    mpv
     inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
+    librewolf
     thunar
     pavucontrol
     obs-cmd
     python3Packages.websocket-client
     procps
     xdg-utils
-    proton-vpn
+    #proton-vpn
     protonplus
     mission-center
     pcsx2
@@ -63,7 +65,16 @@ in
     helix
     lf
     yazi
-
+    zip
+    unzip
+    pipewire.jack
+    xdg-utils
+    yt-dlp
+    ffmpeg
+    jq
+    tmux
+    qemu
+  
     # DEV
     git
     gcc
@@ -76,6 +87,7 @@ in
     pkg-config
     jdk25
     python3
+    nodejs
 
     # LIBS
     libpulseaudio
@@ -102,8 +114,10 @@ in
     kdePackages.okular
     kdePackages.breeze
     kdePackages.kate
+    kdePackages.ark
     kdePackages.ffmpegthumbs
     kdePackages.kio-extras
+    kdePackages.kdenlive
   ];
 
   environment.pathsToLink = [ "/include" "/lib/pkgconfig" "/share/pkgconfig" ];
