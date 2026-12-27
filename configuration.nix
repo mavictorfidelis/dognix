@@ -32,6 +32,9 @@
   environment.sessionVariables.PATH = [
     "/usr/local/bin"
   ];
+
+  # java variables
+  environment.sessionVariables._JAVA_AWT_WM_NONREPARENTING = "1";
   
   # Do not change this after the first install.
   system.stateVersion = "26.05";

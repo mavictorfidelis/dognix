@@ -18,6 +18,7 @@
       "org.vinegarhq.Vinegar"
       "it.mijorus.gearlever"
       "com.protonvpn.www"
+      "app.fluxer.Fluxer"
     ];
   };
 }

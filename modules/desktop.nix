@@ -2,7 +2,17 @@
 
 {
   # X11 / Wayland
-  services.xserver.enable = true;
+  services.xserver = {
+    enable = true;
+
+    # XFCE
+    #desktopManager.xfce.enable = true;
+
+    windowManager.i3 = {
+      enable = true;
+      package = pkgs.i3;
+    };
+  };
 
   services.xserver.xkb = {
     layout = "br";
@@ -15,9 +25,7 @@
   '';
 
   # KDE Plasma
-  #services.displayManager.defaultSession = lib.mkForce "plasma";
-  #services.displayManager.sddm.enable = true;
-  #services.desktopManager.plasma6.enable = true;
+  services.desktopManager.plasma6.enable = true;
 
   # Niri
   programs.niri.enable = true;

@@ -55,6 +55,20 @@
     };
   };
 
+  # Appimage
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+
+    package = pkgs.appimage-run.override {
+      extraPkgs = pkgs: with pkgs; [
+        gtk3
+        webkitgtk_4_1
+        libsoup_3
+      ];
+    };
+  };
+
   # npm
   programs.npm = {
     enable = true;

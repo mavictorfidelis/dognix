@@ -74,7 +74,21 @@ in
     jq
     tmux
     qemu
-  
+    gparted
+    rar
+    unrar  
+    xfce4-whiskermenu-plugin
+
+    #i3
+    i3status
+    i3lock
+    rofi
+    polybar
+    picom
+    dunst
+    feh
+    xss-lock
+
     # DEV
     git
     gcc
@@ -86,8 +100,12 @@ in
     meson
     pkg-config
     jdk25
+    jdk17
     python3
     nodejs
+    gradle
+    intellij-idea
+    vscodium
 
     # LIBS
     libpulseaudio
@@ -105,6 +123,7 @@ in
     libxi
     libxext
     libxfixes
+    libsodium
 
     # KDE Packages
     kdePackages.dolphin
@@ -118,6 +137,10 @@ in
     kdePackages.ffmpegthumbs
     kdePackages.kio-extras
     kdePackages.kdenlive
+
+    # Wine
+    wineWow64Packages.stable
+    winetricks
   ];
 
   environment.pathsToLink = [ "/include" "/lib/pkgconfig" "/share/pkgconfig" ];

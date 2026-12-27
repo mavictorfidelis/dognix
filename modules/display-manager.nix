@@ -2,18 +2,21 @@
 
 {
   services.displayManager.gdm.enable = false;
+  services.displayManager.defaultSession = "niri";
 
   services.displayManager.sddm = {
     enable = true;
     wayland.enable = false;
-    package = pkgs.kdePackages.sddm;
 
     settings = {
       Theme = {
         CursorTheme = "Breeze_Light";
         CursorSize = 24;
       };
-      General.GreeterEnvironment = "XCURSOR_THEME=Breeze_Light,XCURSOR_SIZE=24,XCURSOR_PATH=${pkgs.kdePackages.breeze}/share/icons";
+      General = {
+        GreeterEnvironment = "XCURSOR_THEME=Breeze_Light,XCURSOR_SIZE=24,XCURSOR_PATH=${pkgs.kdePackages.breeze}/share/icons";
+        InputMethod = "";
+      };
     };
 
     extraPackages = with pkgs.kdePackages; [
@@ -23,6 +26,7 @@
       qt5compat
       breeze
     ];
+
   };
 
   # Astronaut Theme
