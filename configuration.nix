@@ -25,6 +25,7 @@
     ./modules/dev-modules.nix
     ./modules/display-manager.nix
     ./modules/ld.nix
+    ./modules/haskell.nix
   ];
 
   # environment bin paths

@@ -10,6 +10,9 @@
 
   # Use latest kernel
   boot.kernelPackages = pkgs.linuxPackages_latest;
+
+  # Normal kernel
+  #boot.kernelPackages = pkgs.linuxPackages;
   
   # zram swap
   zramSwap.enable = true;

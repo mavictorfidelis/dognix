@@ -52,7 +52,7 @@ in
     xdg-utils
     #proton-vpn
     protonplus
-    mission-center
+    #mission-center
     pcsx2
     imv
     netflix
@@ -62,6 +62,7 @@ in
     ffmpeg-headless
     prismlauncher
     adwsteamgtk
+    steamcmd
     helix
     lf
     yazi
@@ -78,6 +79,10 @@ in
     rar
     unrar  
     xfce4-whiskermenu-plugin
+    lutris
+    faugus-launcher
+    mangohud
+    goverlay
 
     #i3
     i3status
@@ -106,6 +111,10 @@ in
     gradle
     intellij-idea
     vscodium
+    sfml
+
+    # DOTNET
+    dotnet-sdk_10
 
     # LIBS
     libpulseaudio
